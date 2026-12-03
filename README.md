@@ -7,7 +7,7 @@ This bucket contains a JSON with the latest versions of these softwares:
 | 7zip | 26.06 |
 | AWSCLI | 2.43.2 |
 | Bun | 1.4.5 |
-| Chrome | 159.0.8154.34 |
+| Chrome | 159.0.8154.59 |
 | GitForWin | 2.56.1 |
 | GithubDesktop | 3.7.1 |
 | NodeJS | 26.14.0 |
