@@ -5,9 +5,9 @@ This bucket contains a JSON with the latest versions of these softwares:
 | Software | Version |
 |----------|---------|
 | 7zip | 26.06 |
-| AWSCLI | 2.43.5 |
+| AWSCLI | 2.43.6 |
 | Bun | 1.4.5 |
-| Chrome | 159.0.8154.59 |
+| Chrome | 160.0.8195.19 |
 | GitForWin | 2.56.1 |
 | GithubDesktop | 3.7.2 |
 | NodeJS | 26.15.0 |
